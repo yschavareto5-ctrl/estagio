@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0e1117;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 8%;
+    background:rgba(14,17,23,.95);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo-link{
+    text-decoration:none;
+}
+
+.logo-link h1{
+    color:#7c5cff;
+    font-size:2rem;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:1rem;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#7c5cff;
+}
+
+/* GUITAR HERO */
+
+.guitar{
+    margin-top:120px;
+    padding:50px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.todo h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.todo p{
+    line-height:1.8;
+    color:#c4c4c4;
+}
+
+.opcoes-jogo{
+    margin-top:20px;
+}
+
+.opcoes-jogo ul{
+    margin-top:15px;
+    margin-left:20px;
+}
+
+.opcoes-jogo li{
+    margin-bottom:10px;
+    color:#ddd;
+}
+
+.hero{
+    width:100%;
+    max-width:500px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(124,92,255,.3);
+}
+
+/* BOTÕES */
+
+.card-btn,
+.card-btn2{
+    margin-top:25px;
+    border:none;
+    padding:15px 30px;
+    border-radius:15px;
+    background:linear-gradient(135deg,#7c5cff,#4f8cff);
+    color:white;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card-btn:hover,
+.card-btn2:hover{
+    transform:translateY(-5px);
+}
+
+/* TITULO */
+
+.sec1{
+    padding:80px 8% 40px;
+    text-align:center;
+}
+
+.sec1 h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.sec1 p{
+    color:#c5c5c5;
+}
+
+.contador{
+    display:inline-block;
+    margin-top:20px;
+    font-size:2rem;
+    color:#7c5cff;
+}
+
+/* CARDS */
+
+.sec2{
+    padding:40px 8% 100px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#171b24;
+    border-radius:25px;
+    overflow:hidden;
+    transition:.4s;
+    border:1px solid rgba(255,255,255,.05);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(124,92,255,.2);
+}
+
+.card-img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-box{
+    padding:20px;
+}
+
+.card-title{
+    font-size:1.3rem;
+}
+
+.card-btn{
+    margin:0 20px 20px;
+    width:calc(100% - 40px);
+}
+
+/* FOOTER */
+
+footer{
+    background:#171b24;
+    padding:50px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.sobreroda{
+    color:#c5c5c5;
+    max-width:500px;
+}
+
+.siteetec{
+    margin-top:15px;
+    display:inline-block;
+    text-decoration:none;
+    color:#7c5cff;
+}
+
+#redes{
+    display:flex;
+    gap:20px;
+}
+
+.social{
+    font-size:2rem;
+    color:white;
+    transition:.3s;
+}
+
+.social:hover{
+    color:#7c5cff;
+    transform:scale(1.1);
+}
+
+.centerS{
+    width:300px;
+    max-width:100%;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    .guitar{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        gap:20px;
+    }
+
+    .todo h1{
+        font-size:2.3rem;
+    }
+
+    .sec1 h1{
+        font-size:2.2rem;
+    }
+
+    footer{
+        text-align:center;
+        justify-content:center;
+    }
+}
